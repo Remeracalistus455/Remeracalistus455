@@ -17,6 +17,6 @@ I create attractive social media designs, promotional graphics, product adverts 
 *A glimpse of some of the projects I've been working on.*
 
 **Fresh Bites - food website**
-![image](1 anietie etuk data analytics car project.jpeg)
+![Fresh Bites Project](Fresh Bite.png.jpg)
 
 
