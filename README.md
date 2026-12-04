@@ -17,6 +17,6 @@ I create attractive social media designs, promotional graphics, product adverts 
 *A glimpse of some of the projects I've been working on.*
 
 **Fresh Bites - food website**
-![Fresh Bite]<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/Fresh%20Bite.png.jpg" width="500">
+![Fresh Bite]<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/Fresh%20Bite.png.jpg" width="350">
 
 
