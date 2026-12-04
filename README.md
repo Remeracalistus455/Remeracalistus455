@@ -1,6 +1,4 @@
-<!--
-**Remeracalistus455/Remeracalistus455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-<!--Section 1: Introduce your self-->
+
 ## ABOUT ME
 Hello! I'm Rejoice Calistus🤓, a graphic designer and aspiring front-end web developer with a passion for creativity, technology and building digital experiences. I enjoy transforming ideas into attractive designs and functional websites.
 
@@ -17,6 +15,42 @@ I create attractive social media designs, promotional graphics, product adverts 
 *A glimpse of some of the projects I've been working on.*
 
 **Fresh Bites - food website**
-![<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/Fresh%20Bite.png.jpg" width="30">]
+[<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/Fresh%20Bite.png.jpg" width="20">](fresh bite.png.jpg)
+
+A fresh website project featuring food displays, shopping cart functionality and quantity controls.
+
+[View Project](https://www.linkedin.com/pulse/predictive-modeling-hypothesis-testing-using-titanic-dataset-anietie/)
+
+## CONTACT DETAILS
+
+*Let’s connect and create something meaningful together!*
+<table>
+  <tbody>
+    <tr>
+      <td>📧</td>
+      <td><a href="calistusrejoice@gmail.com">calistusrejoice@gmail.com</a></td>
+    </tr>
+    <tr>
+      <td>📞</td>
+      <td>(+234)8148293829</td>
+    </tr>
+    <tr>
+      <td>📍</td>
+      <td>PH, Nigeria</td>
+    </tr>
+    <tr>
+      <td>⬇️</td>
+      <td><a>Download my CV</a></td>
+    </tr>
+    <tr>
+      <td>🌐</td>
+      <td><a>The things I do daily on LinkedIn</a></td>
+    </tr>
+    <tr>
+      <td>📺</td>
+      <td><a>Watch my tutorials on YouTube</a></td>
+    </tr>
+  </tbody>
+</table>
 
 
