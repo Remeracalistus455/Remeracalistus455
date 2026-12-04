@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td width="30%" valign="top">
-<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/remera.png.jpg" width="150">
+<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/remera.png.jpg" width="170">
 </td>
 <td width="70%" valign="top">
 
