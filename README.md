@@ -9,9 +9,6 @@
 <h2>ABOUT ME</h2>
 Hello! I'm Rejoice Calistus🤓, a graphic designer and aspiring front-end web developer with a passion for creativity, technology and building digital experiences. I enjoy transforming ideas into attractive designs and functional websites.
 
-</td>
-</tr>
-</table>
 
 ## WHAT I DO
 *I create visual designs and develop websites while continuously improving my digital skills.*
@@ -62,6 +59,10 @@ A fresh website project featuring food displays, shopping cart functionality and
       <td><a>Watch my tutorials on YouTube</a></td>
     </tr>
   </tbody>
+</table>
+
+</td>
+</tr>
 </table>
 
 
