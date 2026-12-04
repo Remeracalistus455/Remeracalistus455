@@ -1,4 +1,12 @@
-
+<table>
+<tr>
+<td width="65%">
+</td>
+<td width="35%">
+<img src="remera.png.jpg" width="180">
+</td>
+</tr>
+</table>
 ## ABOUT ME
 Hello! I'm Rejoice Calistus🤓, a graphic designer and aspiring front-end web developer with a passion for creativity, technology and building digital experiences. I enjoy transforming ideas into attractive designs and functional websites.
 
