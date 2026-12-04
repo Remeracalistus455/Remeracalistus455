@@ -1,12 +1,14 @@
+
 <table>
 <tr>
-<td width="65%">
-## ABOUT ME
+<td width="30%" valign="top">
+<img src="https://github.com/Remeracalistus455/Remeracalistus455/blob/main/remera.png.jpg" width="180">
+</td>
+<td width="70%" valign="top">
+
+<h2>ABOUT ME</h2>
 Hello! I'm Rejoice Calistus🤓, a graphic designer and aspiring front-end web developer with a passion for creativity, technology and building digital experiences. I enjoy transforming ideas into attractive designs and functional websites.
 
-</td>
-<td width="35%">
-<img src="remera.png.jpg" width="180">
 </td>
 </tr>
 </table>
