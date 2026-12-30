@@ -36,7 +36,7 @@ A fresh website project featuring food displays, shopping cart functionality and
   <tbody>
     <tr>
       <td>📧</td>
-      <td><a href="remeracalistus@gmail.com">calistusrejoice@gmail.com</a></td>
+      <td><a href="remeracalistus455@gmail.com">calistusrejoice@gmail.com</a></td>
     </tr>
     <tr>
       <td>📞</td>
