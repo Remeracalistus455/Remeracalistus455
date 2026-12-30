@@ -27,7 +27,7 @@ I create attractive social media designs, promotional graphics, product adverts 
 
 A fresh website project featuring food displays, shopping cart functionality and quantity controls.
 
-[View Project](https://www.linkedin.com/pulse/predictive-modeling-hypothesis-testing-using-titanic-dataset-anietie/)
+[View Project](https://remeracalistus455.github.io/Bite/)
 
 ## CONTACT DETAILS
 
@@ -36,7 +36,7 @@ A fresh website project featuring food displays, shopping cart functionality and
   <tbody>
     <tr>
       <td>📧</td>
-      <td><a href="calistusrejoice@gmail.com">calistusrejoice@gmail.com</a></td>
+      <td><a href="remeracalistus455@gmail.com">calistusrejoice@gmail.com</a></td>
     </tr>
     <tr>
       <td>📞</td>
