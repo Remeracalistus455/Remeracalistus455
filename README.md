@@ -27,7 +27,7 @@ I create attractive social media designs, promotional graphics, product adverts 
 
 A fresh website project featuring food displays, shopping cart functionality and quantity controls.
 
-[View Project](https://remeracalistus455.github.io/Bite/)
+[View Project](https://remeracalistus455.github.io/fresh-bite-restaurant/)
 
 ## CONTACT DETAILS
 
